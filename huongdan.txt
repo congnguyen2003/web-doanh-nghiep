@@ -1,0 +1,2 @@
+Bước 1: ở đường dẫn ban đầu: chạy npm start hoặc npm run dev-server
+Bước 2: cd vào đường dẫn /server rồi chạy node server.js
